@@ -1,0 +1,3 @@
+User prompt: Adjust the camera position so that the viewing angle is consistent with the target image
+Mode: EDIT-TO-MATCH
+Inputs: /Users/ethan/Projects/VIGA/data/blenderbench/level1/camera1/blender_file.blend, /Users/ethan/Projects/VIGA/data/blenderbench/level1/camera1/renders/goal/render1.png

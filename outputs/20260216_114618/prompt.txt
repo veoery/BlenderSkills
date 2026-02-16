@@ -1,0 +1,3 @@
+User prompt: create a modern coffee table
+Mode: CREATE
+Inputs: None

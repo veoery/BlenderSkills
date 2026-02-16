@@ -1,0 +1,581 @@
+{
+  "status": "success",
+  "blend_file": "/Users/ethan/Projects/VIGA/data/blenderbench/level1/camera1/blender_file.blend",
+  "scene": {
+    "name": "Scene",
+    "frame_range": [
+      1,
+      60
+    ],
+    "fps": 24,
+    "render_engine": "CYCLES",
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  "counts": {
+    "objects": 12,
+    "meshes": 4,
+    "cameras": 3,
+    "lights": 3,
+    "empties": 2,
+    "armatures": 0,
+    "curves": 0,
+    "materials": 6,
+    "collections": 2
+  },
+  "objects": [
+    {
+      "name": "body",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": "Stylized Fat Character",
+      "mesh": {
+        "vertices": 6125,
+        "edges": 12244,
+        "faces": 6120
+      },
+      "bound_box_local": {
+        "min": [
+          -0.6977,
+          -0.5158,
+          0.5434
+        ],
+        "max": [
+          0.6976,
+          0.2562,
+          1.8277
+        ]
+      },
+      "materials": [
+        "Material.002"
+      ],
+      "shape_keys": [
+        {
+          "name": "Basis",
+          "value": 0.0
+        },
+        {
+          "name": "BellySag",
+          "value": 0.0
+        },
+        {
+          "name": "BellyShrink",
+          "value": 0.0
+        },
+        {
+          "name": "ShoulderWideness",
+          "value": 0.0
+        },
+        {
+          "name": "BackTaper",
+          "value": 0.0
+        },
+        {
+          "name": "ChestEnlarge",
+          "value": 0.0
+        },
+        {
+          "name": "Abs",
+          "value": 0.0
+        },
+        {
+          "name": "ChestArea",
+          "value": 0.0
+        },
+        {
+          "name": "MoreChin",
+          "value": 0.0
+        },
+        {
+          "name": "eyelids",
+          "value": 0.0
+        },
+        {
+          "name": "nose",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Camera1",
+      "type": "CAMERA",
+      "location": [
+        -1.0292,
+        1.696,
+        1.1705
+      ],
+      "rotation_euler_deg": [
+        89.96,
+        0.0,
+        208.69
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null,
+      "camera": {
+        "type": "PERSP",
+        "lens": 50.0,
+        "ortho_scale": null,
+        "clip_start": 0.1,
+        "clip_end": 100.0
+      }
+    },
+    {
+      "name": "Camera2",
+      "type": "CAMERA",
+      "location": [
+        -1.0292,
+        1.696,
+        1.1705
+      ],
+      "rotation_euler_deg": [
+        89.96,
+        -0.0,
+        208.69
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null,
+      "camera": {
+        "type": "PERSP",
+        "lens": 50.0,
+        "ortho_scale": null,
+        "clip_start": 0.1,
+        "clip_end": 100.0
+      }
+    },
+    {
+      "name": "Camera3",
+      "type": "CAMERA",
+      "location": [
+        1.8612,
+        0.7816,
+        1.0823
+      ],
+      "rotation_euler_deg": [
+        90.96,
+        0.0,
+        113.69
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null,
+      "camera": {
+        "type": "PERSP",
+        "lens": 42.0,
+        "ortho_scale": null,
+        "clip_start": 0.1,
+        "clip_end": 100.0
+      }
+    },
+    {
+      "name": "Eye.brown.002",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": "Stylized Fat Character",
+      "mesh": {
+        "vertices": 746,
+        "edges": 1464,
+        "faces": 720
+      },
+      "bound_box_local": {
+        "min": [
+          -0.0699,
+          -0.1032,
+          1.6773
+        ],
+        "max": [
+          0.0699,
+          -0.0744,
+          1.724
+        ]
+      },
+      "modifiers": [
+        {
+          "name": "Mirror",
+          "type": "MIRROR"
+        }
+      ],
+      "materials": [
+        "Iris.002",
+        "Eye.002"
+      ]
+    },
+    {
+      "name": "hair",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": "Stylized Fat Character",
+      "mesh": {
+        "vertices": 7148,
+        "edges": 14230,
+        "faces": 7147
+      },
+      "bound_box_local": {
+        "min": [
+          -0.1527,
+          -0.1644,
+          1.4774
+        ],
+        "max": [
+          0.1526,
+          0.1729,
+          1.8596
+        ]
+      },
+      "materials": [
+        "Material.001"
+      ],
+      "shape_keys": [
+        {
+          "name": "Basis",
+          "value": 0.0
+        },
+        {
+          "name": "beardchin",
+          "value": 0.0
+        },
+        {
+          "name": "eyelash",
+          "value": 0.0
+        },
+        {
+          "name": "mustache",
+          "value": 0.0
+        },
+        {
+          "name": "bang",
+          "value": 0.0
+        },
+        {
+          "name": "hair",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Light",
+      "type": "LIGHT",
+      "location": [
+        2.2247,
+        -0.8583,
+        2.4017
+      ],
+      "rotation_euler_deg": [
+        37.26,
+        3.16,
+        106.94
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null,
+      "light": {
+        "type": "POINT",
+        "energy": 500.0,
+        "color": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Light.001",
+      "type": "LIGHT",
+      "location": [
+        -1.5869,
+        -2.2298,
+        1.1494
+      ],
+      "rotation_euler_deg": [
+        37.26,
+        3.16,
+        106.94
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null,
+      "light": {
+        "type": "POINT",
+        "energy": 500.0,
+        "color": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "Light.002",
+      "type": "LIGHT",
+      "location": [
+        0.4893,
+        0.9394,
+        1.6573
+      ],
+      "rotation_euler_deg": [
+        37.26,
+        3.16,
+        106.94
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null,
+      "light": {
+        "type": "POINT",
+        "energy": 500.0,
+        "color": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "short",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": false,
+      "parent": "Stylized Fat Character",
+      "mesh": {
+        "vertices": 1004,
+        "edges": 1969,
+        "faces": 964
+      },
+      "bound_box_local": {
+        "min": [
+          -0.3381,
+          -0.3956,
+          0.5313
+        ],
+        "max": [
+          0.339,
+          0.2266,
+          0.8593
+        ]
+      },
+      "materials": [
+        "TT_checker_4096x4096_UV_GRID"
+      ],
+      "shape_keys": [
+        {
+          "name": "Basis",
+          "value": 0.0
+        },
+        {
+          "name": "WaistLineShrink",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Stylized Couple Character",
+      "type": "EMPTY",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.153,
+        0.153,
+        0.153
+      ],
+      "visible": false,
+      "parent": null
+    },
+    {
+      "name": "Stylized Fat Character",
+      "type": "EMPTY",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "parent": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Dots Stroke",
+      "use_nodes": false
+    },
+    {
+      "name": "Eye.002",
+      "use_nodes": true
+    },
+    {
+      "name": "Iris.002",
+      "use_nodes": true
+    },
+    {
+      "name": "Material.001",
+      "use_nodes": true,
+      "principled_bsdf": {
+        "base_color": [
+          0.8,
+          0.8,
+          0.8,
+          1.0
+        ],
+        "metallic": 0.0,
+        "roughness": 0.95
+      }
+    },
+    {
+      "name": "Material.002",
+      "use_nodes": true,
+      "principled_bsdf": {
+        "base_color": [
+          0.8,
+          0.8,
+          0.8,
+          1.0
+        ],
+        "metallic": 0.0,
+        "roughness": 0.595
+      }
+    },
+    {
+      "name": "TT_checker_4096x4096_UV_GRID",
+      "use_nodes": true,
+      "principled_bsdf": {
+        "base_color": [
+          0.8,
+          0.8,
+          0.8,
+          1.0
+        ],
+        "metallic": 0.0,
+        "roughness": 0.795
+      }
+    }
+  ],
+  "collections": [
+    {
+      "name": "Collection",
+      "objects": [
+        "Light",
+        "Camera1",
+        "Camera2",
+        "Camera3"
+      ]
+    },
+    {
+      "name": "Stylized Fat Character",
+      "objects": [
+        "Stylized Fat Character",
+        "short",
+        "hair",
+        "Eye.brown.002",
+        "body",
+        "Light.001",
+        "Light.002"
+      ]
+    }
+  ],
+  "world": {
+    "name": "World"
+  }
+}
